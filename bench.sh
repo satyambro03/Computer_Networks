@@ -9,6 +9,7 @@ sudo ip link add players type veth peer name eth0 netns arcade
 sudo ip addr add 10.0.0.2/24 dev players
 sudo ip link set players up
 
+
 sudo ip -n arcade addr add 10.0.0.1/24 dev eth0
 sudo ip -n arcade link set eth0 up
 sudo ip -n arcade link set lo up
